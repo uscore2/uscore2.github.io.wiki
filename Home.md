@@ -2,13 +2,13 @@ Welcome to the uscore2.github.io wiki!
 
 Here’s an overview of Markdown syntax to use for editing pages.
 
-## Headers
+### Headers
 ```
 # This is an <h1> tag
 ## This is an <h2> tag
 ###### This is an <h6> tag
 ```
-## Emphasis
+### Emphasis
 
 ```
 *This text will be italic*
@@ -20,7 +20,7 @@ __This will also be bold__
 _You **can** combine them_
 Lists
 ```
-## Unordered
+### Unordered
 ```
 * Item 1
 * Item 2
@@ -35,24 +35,24 @@ Lists
    * Item 3a
    * Item 3b
 ```
-## Images
+### Images
 ```
 ![GitHub Logo](/images/logo.png)
 Format: ![Alt Text](url)
 ```
-## Links
+### Links
 ```
 http://github.com - automatic!
 [GitHub](http://github.com)
 ```
-## Blockquotes
+### Blockquotes
 ```
 As Kanye West said:
 
 > We're living the future so
 > the present is our past.
 ```
-## Inline code
+### Inline code
 ```
 I think you should use an
 `<addr>` element here instead.
